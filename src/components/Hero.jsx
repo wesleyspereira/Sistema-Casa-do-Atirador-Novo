@@ -1,32 +1,26 @@
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowDownRight, ArrowRight, MoveUpRight } from "lucide-react";
 import "../styles/hero.css";
+import heroCover from "../assets/capa-hero-estatica.webp";
 
 export default function Hero() {
-  // Seu vídeo original foi preservado em public/videos/hero.mp4.
-  // Para trocar no futuro, substitua apenas o arquivo mantendo o nome.
-  const heroVideo = `${import.meta.env.BASE_URL}videos/hero.mp4`;
-
   return (
     <section className="hero" id="inicio" aria-labelledby="hero-title">
       <div className="container hero__layout">
         <div className="hero__text">
-          <span className="eyebrow">Experiência • tradição • precisão</span>
+          <span className="hero__eyebrow"><span className="hero__red-line" /> A tradição encontra a precisão</span>
           <h1 id="hero-title">Casa do <span>Atirador</span></h1>
-          <p>Equipamentos, acessórios e soluções para quem vive o tiro com responsabilidade e paixão.</p>
+          <p>Um universo de equipamentos, acessórios e atendimento especializado. Conheça a Casa do Atirador em Guarapari.</p>
           <div className="hero__actions">
-            <a className="button button--primary" href="#categorias">Explorar categorias <ArrowUpRight size={16} /></a>
-            <a className="button button--ghost" href="#empresa">Conheça a empresa</a>
+            <a className="button button--primary" href="#categorias">Conheça nossas linhas <MoveUpRight size={17}/></a>
+            <a className="button button--ghost" href="#empresa">Nossa história <ArrowRight size={16}/></a>
           </div>
+          <div className="hero__micro"><span>01 / 04</span><span>Especialistas em atendimento e orientação</span></div>
         </div>
-
-        <div className="hero__visual" aria-label="Vídeo de apresentação da Casa do Atirador">
-          <video className="hero__video" autoPlay muted loop playsInline preload="metadata" aria-hidden="true">
-            <source src={heroVideo} type="video/mp4" />
-            Seu navegador não suporta a reprodução de vídeo.
-          </video>
+        <div className="hero__visual" aria-label="Equipamentos e acessórios de tiro esportivo">
+          <img className="hero__cover-image" src={heroCover} alt="Equipamentos de tiro esportivo em composição fotográfica sobre fundo escuro" loading="eager" fetchPriority="high" />
         </div>
       </div>
-      <a href="#categorias" className="hero__scroll">Role para explorar <ArrowDown size={15} /></a>
+      <a className="hero__down" href="#beneficios" aria-label="Conheça nossos diferenciais"><ArrowDownRight size={17}/> Descubra mais</a>
     </section>
   );
 }

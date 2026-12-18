@@ -13,7 +13,7 @@ export default function Footer() {
         <div className="footer__columns">
           <div>
             <span className="footer__title">Navegação</span>
-            <a href="#inicio">Início</a><a href="#categorias">Categorias</a><a href="#destaques">Destaques</a><a href="#servicos">Serviços</a><a href="#empresa">A empresa</a>
+            <a href="#inicio">Início</a><a href="#categorias">Categorias</a><a href="#destaques">Destaques</a><a href="#servicos">Serviços</a><a href="#empresa">A empresa</a><a href="#formulario">Formulário</a>
           </div>
           <div>
             <span className="footer__title">Contato</span>
